@@ -1,5 +1,5 @@
 [project]
-name = "firstcycling"
+name = "iflow-mcp_firstcycling"
 version = "0.1.0"
 description = "FirstCycling MCP server for accessing professional cycling data"
 readme = "README.md"
@@ -17,3 +17,6 @@ dependencies = [
     "slumber",
     "soupsieve",
 ]
+
+[project.scripts]
+firstcycling = "firstcycling:mcp.run"
